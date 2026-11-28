@@ -1,0 +1,10 @@
+/.vs/
+/out/
+/local/
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.run
+*.zip
